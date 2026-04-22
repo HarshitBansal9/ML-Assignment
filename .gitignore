@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/*.joblib
+plots/*.png
+outputs/
+*.zip
+.env
+venv/
+.venv/
+csv/
